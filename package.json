@@ -1,0 +1,37 @@
+{
+  "name": "@skynes/html-builder",
+  "version": "1.0.3",
+  "description": "Standalone HTML bundle builder for offline WebView",
+  "main": "build.js",
+  "bin": "./cli.js",
+  "files": [
+    "build.js",
+    "cli.js",
+    "build.config.example.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build.js",
+    "build:help": "node build.js --help"
+  },
+  "keywords": [
+    "html",
+    "bundle",
+    "offline",
+    "webview"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skynes/html-builder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/skynes/html-builder/issues"
+  },
+  "author": "Skynes",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "mime-types": "^2.1.35"
+  }
+}

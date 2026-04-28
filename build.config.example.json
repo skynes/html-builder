@@ -1,0 +1,8 @@
+{
+  "input": "../source-app/web/index.html",
+  "targets": {
+    "default": "../source-app/dist/bundle.html",
+    "android": "../android-app/app/src/main/assets/web.bundle.html",
+    "windows": "../windows-app/MyApp/www/web.bundle.html"
+  }
+}
